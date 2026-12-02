@@ -1,15 +1,12 @@
 ```
 Jhonatan@github
 ----------------------
-OS: Developer Edition
 Host: Besser Solutions
 Location: Punto Fijo, Falcón, Venezuela
-Title: Systems Developer & Data Analyst
-Editor: Neovim
+Job-Position: Systems Developer & Data Analyst
 Stack: Go | Node.js | PostgreSQL | Grafana | Docker | Git | Python | Bash | Linux Administration
-Working-On: IPTV infrastructure monitoring solutions
-Learning: Pure Mathematics
-Ask-About: Backend development, data analysis, system security and stability
+Working-On: IPTV Streaming & Monitoring Solutions
+Ask-About: Backend Development, Data Analysis, System Security and Stability
 Uptime: Always coding ☕
 ```
 
@@ -19,7 +16,7 @@ Uptime: Always coding ☕
 
 ## 📫 Connect
 
-- 🌐 [Website](https://blog.jmustiola.com)
+<!-- - 🌐 [Website](https://blog.jmustiola.com) -->
 - 📧 [Email](mailto:mustiolajhonatan@gmail.com)
 - 𝕏 [Twitter](https://twitter.com/_n3oc0rt3x)
 - 💼 [LinkedIn](https://linkedin.com/in/jhonatan-mustiola)
